@@ -1,0 +1,46 @@
+# =========================
+# 🔥 Backend (Node)
+# =========================
+backend/node_modules/
+backend/.env
+
+# Logs
+backend/logs
+backend/*.log
+npm-debug.log*
+
+# =========================
+# 🔥 Frontend (React + Vite)
+# =========================
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# =========================
+# 🔐 Environment files
+# =========================
+.env
+.env.*
+
+# =========================
+# 🧠 General
+# =========================
+node_modules/
+dist/
+build/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# =========================
+# 📊 Optional (if generated)
+# =========================
+coverage/
